@@ -1,8 +1,8 @@
-# Auto-Docs Project Report vv1.2.0 (v1.2.0)
+# Auto-Docs Project Report vv1.2.0-2-g950d52f (main)
 
-> **Project Version**: `v1.2.0`
-> **Target Branch**: `v1.2.0`
-> **Last Updated**: 2026-11-14 03:20:48 UTC (UTC) / 2026-11-14 12:20:48 KST (KST)
+> **Project Version**: `v1.2.0-2-g950d52f`
+> **Target Branch**: `main`
+> **Last Updated**: 2026-11-14 03:29:40 UTC (UTC) / 2026-11-14 12:29:40 KST (KST)
 
 ## 🎯 1. Program Intent & Implementation Purpose
 - **Design Intent**: Automated AI-driven documentation engine to eliminate manual documentation drift.
@@ -46,4 +46,4 @@ pkg/secretops/dispatcher.go
 
 
 ## Changed Files
-[.github/workflows/release-auto-docs.yml action.yml cmd/vulnhound/main.go]
+[.github/workflows/release-auto-docs.yml]
